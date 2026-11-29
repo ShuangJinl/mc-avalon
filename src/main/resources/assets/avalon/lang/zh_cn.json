@@ -1,0 +1,21 @@
+{
+  "itemGroup.avalon.main": "阿瓦隆",
+  "item.avalon.identity_card": "身份牌（旧）",
+  "item.avalon.role_merlin": "梅林",
+  "item.avalon.role_percival": "派西维尔",
+  "item.avalon.role_servant": "忠臣",
+  "item.avalon.role_morgana": "莫甘娜",
+  "item.avalon.role_assassin": "刺客",
+  "item.avalon.role_minion": "爪牙",
+  "item.avalon.role_mordred": "莫德雷德",
+  "item.avalon.ready_token": "就绪确认",
+  "item.avalon.evil_done": "互认完毕",
+  "item.avalon.reveal_done": "阅毕确认",
+  "item.avalon.speech_done": "发言结束",
+  "item.avalon.leader_badge": "队长徽章",
+  "item.avalon.vote_approve": "赞成票",
+  "item.avalon.vote_reject": "反对票",
+  "item.avalon.quest_success": "成功卡",
+  "item.avalon.quest_fail": "失败卡",
+  "item.avalon.assassin_blade": "刺客之刃"
+}

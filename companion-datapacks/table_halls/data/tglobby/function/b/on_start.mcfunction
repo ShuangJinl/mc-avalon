@@ -1,0 +1,4 @@
+scoreboard players set #b_state tgl 1
+title @a[tag=tgb] title {"text":"猫局开场","color":"gold","bold":true}
+title @a[tag=tgb] subtitle {"text":"轮到你时出牌 · 谨慎结束回合","color":"aqua","bold":false}
+tellraw @a[tag=tgb] [{"text":"〔玩法回顾〕","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger tgl_action set 201"},"hoverEvent":{"action":"show_text","contents":{"text":"点击选择；不需要管理员权限","color":"gray","bold":false}}},{"text":"〔重开操作 / 查看状态〕","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger tgl_action set 26"},"hoverEvent":{"action":"show_text","contents":{"text":"点击选择；不需要管理员权限","color":"gray","bold":false}}},{"text":"〔安全中止 · 房主〕","color":"red","clickEvent":{"action":"run_command","value":"/trigger tgl_action set 25"},"hoverEvent":{"action":"show_text","contents":{"text":"点击选择；不需要管理员权限","color":"gray","bold":false}}}]

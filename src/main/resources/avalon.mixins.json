@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.avalon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InventoryMixin",
+    "PlayerDropMixin",
+    "EquipmentPacketMixin",
+    "ServerPlayerDropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "avalon",
+  "version": "${version}",
+  "name": "Avalon",
+  "description": "阿瓦隆：完整 8/9 人局流程自动化（身份、投票、任务、刺杀）",
+  "authors": [
+    "饕餮"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "accessWidener": "avalon.accesswidener",
+  "entrypoints": {
+    "main": [
+      "com.avalon.AvalonMod"
+    ],
+    "client": [
+      "com.avalon.client.AvalonClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "avalon.mixins.json"
+  ]
+}

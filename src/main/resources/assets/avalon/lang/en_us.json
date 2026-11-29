@@ -1,0 +1,21 @@
+{
+  "itemGroup.avalon.main": "Avalon",
+  "item.avalon.identity_card": "Identity Card (legacy)",
+  "item.avalon.role_merlin": "Merlin",
+  "item.avalon.role_percival": "Percival",
+  "item.avalon.role_servant": "Loyal Servant",
+  "item.avalon.role_morgana": "Morgana",
+  "item.avalon.role_assassin": "Assassin",
+  "item.avalon.role_minion": "Minion",
+  "item.avalon.role_mordred": "Mordred",
+  "item.avalon.ready_token": "Ready",
+  "item.avalon.evil_done": "Meet Over",
+  "item.avalon.reveal_done": "Done Viewing",
+  "item.avalon.speech_done": "Speech Done",
+  "item.avalon.leader_badge": "Leader Badge",
+  "item.avalon.vote_approve": "Approve",
+  "item.avalon.vote_reject": "Reject",
+  "item.avalon.quest_success": "Success Card",
+  "item.avalon.quest_fail": "Fail Card",
+  "item.avalon.assassin_blade": "Assassin Blade"
+}

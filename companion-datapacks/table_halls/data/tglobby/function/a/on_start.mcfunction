@@ -1,0 +1,4 @@
+scoreboard players set #a_state tgl 1
+title @a[tag=tga] title {"text":"誓约已启","color":"gold","bold":true}
+title @a[tag=tga] subtitle {"text":"身份仅自己看 · 按手中物品推进","color":"aqua","bold":false}
+tellraw @a[tag=tga] [{"text":"〔玩法回顾〕","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger tgl_action set 101"},"hoverEvent":{"action":"show_text","contents":{"text":"点击选择；不需要管理员权限","color":"gray","bold":false}}},{"text":"〔重开操作 / 查看状态〕","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger tgl_action set 16"},"hoverEvent":{"action":"show_text","contents":{"text":"点击选择；不需要管理员权限","color":"gray","bold":false}}},{"text":"〔安全中止 · 房主〕","color":"red","clickEvent":{"action":"run_command","value":"/trigger tgl_action set 15"},"hoverEvent":{"action":"show_text","contents":{"text":"点击选择；不需要管理员权限","color":"gray","bold":false}}}]
